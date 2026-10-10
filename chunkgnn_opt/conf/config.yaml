@@ -1,0 +1,10 @@
+defaults:
+  - dataset: Reddit
+  - run_env: multi_gpu
+  - opt: config
+  - training_settings: super_batch
+  - model: SAGE
+  - log: info
+  - exp_settings: e2e
+  - hydra/callbacks: 
+    - my_callback

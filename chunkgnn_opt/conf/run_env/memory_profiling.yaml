@@ -1,0 +1,9 @@
+# 内存分析配置
+memory_profiling:
+  enabled: true         
+  log_interval: 10      
+  log_to_csv: true      
+
+defaults:
+  - prof: memory_prof 
+  - comm: default

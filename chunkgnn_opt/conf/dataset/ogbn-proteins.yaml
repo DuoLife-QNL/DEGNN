@@ -1,0 +1,14 @@
+name: ogbn-proteins
+multilabel: True
+eval_metric: 'auc-roc'
+dataset_path: 'datasets/ogbn-datasets/datasets'
+part_path: 'datasets/ogbn-datasets/partitions'
+shuffle_data: true
+num_parts: 4
+partition_method: 'random'
+
+
+# Belowings are placeholder parameters
+n_class: 0
+n_feat: 0
+n_train: 0

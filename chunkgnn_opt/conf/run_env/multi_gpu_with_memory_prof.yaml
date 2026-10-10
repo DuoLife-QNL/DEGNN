@@ -1,0 +1,3 @@
+defaults:
+  - device_settings: multi_gpu
+  - memory_profiling 

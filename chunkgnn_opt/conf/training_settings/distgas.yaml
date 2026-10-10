@@ -1,0 +1,9 @@
+system_name: distgas
+fuse_remote: False
+fuse_layer: False
+train_nodes_only: False
+comm_agged_async: False
+inductive: false
+standalone_inf: True
+evaluate: true
+test_every: 1

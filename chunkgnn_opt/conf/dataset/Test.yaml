@@ -1,0 +1,12 @@
+name: Test
+
+part_path: '/home/lihz/Codes/chunk-gnn/partitions'
+partition_method: random
+shuffle_data: false
+num_parts: 4
+batch_size: 1
+num_layers: 3
+hidden_channels: 256
+epochs: 10
+lr: 0.01
+inference_batch_size: 1000000

@@ -1,0 +1,24 @@
+system_name: chunkgnn
+fuse_remote: True
+fuse_layer: False
+train_nodes_only: False
+comm_agged_async: True
+inductive: false
+standalone_inf: True
+evaluate: true
+test_every: 1
+save_model: False
+record_importance: false
+importance_threshold: 1 # Keep top 100% important nodes (all keep)
+use_importance_masking: false # Control whether to use importance-based masking
+use_quantization: true  # Enable int8 quantization for history embeddings
+quantization_scheme: full_range # Choose between 'full_range' or 'legacy'
+use_period_super_batch: False
+period_size: 10
+
+# New importance score calculation settings
+importance_score:
+  use_decay: false  # Whether to use exponential moving average
+  decay_factor: 0.99  # Decay factor for exponential moving average
+  use_freq: false  # Whether to use edge frequency information
+  deduplicate_nodes: False # Whether to deduplicate nodes when updating importance scores 

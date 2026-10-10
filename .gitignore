@@ -1,0 +1,17 @@
+__pycache__
+.vscode/
+/outputs/
+/filtered_outputs/
+/outputs_archive/
+/multirun
+/multirun-archive
+/dataset/
+datasets
+partitions/
+profiling/
+output.csv
+*.csv
+logs/
+slurm-*.out
+core.*
+outputs

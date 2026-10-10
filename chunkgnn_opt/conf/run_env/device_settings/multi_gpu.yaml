@@ -1,0 +1,4 @@
+devices: [0,1,2,3]
+inference:
+  device: cpu
+  buffer: cpu

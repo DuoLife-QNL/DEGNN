@@ -1,0 +1,6 @@
+# 启用标准性能分析
+profiling: false
+acclog: false
+
+# 内存分析配置
+cuda_sync: false

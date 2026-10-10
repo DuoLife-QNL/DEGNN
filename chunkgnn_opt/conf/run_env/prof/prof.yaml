@@ -1,0 +1,3 @@
+profiling: true
+acclog: false
+# prof_path: '/home/lihz/Codes/chunk-gnn/outputs/Profiling/${training_method.name}/${dataset.name}/default'

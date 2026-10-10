@@ -1,0 +1,8 @@
+name: ogbn-papers100M
+multilabel: False
+eval_metric: 'accuracy'
+dataset_path: 'datasets/ogbn-datasets/datasets'
+part_path: 'datasets/ogbn-datasets/partitions'
+shuffle_data: true
+num_parts: 4
+partition_method: 'random'

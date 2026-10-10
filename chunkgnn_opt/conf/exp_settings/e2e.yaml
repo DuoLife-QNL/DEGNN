@@ -1,0 +1,10 @@
+read_from_shm: False
+batch: 
+  record_time: False
+  record_acc: False
+  evaluate_every: 10000000
+  incremental_eval: False
+epoch:
+  skip_first: True
+  record_time: False
+  record_acc:  False # This only indicates whether logs should be output. The evaluation is constrolled somewhere else.

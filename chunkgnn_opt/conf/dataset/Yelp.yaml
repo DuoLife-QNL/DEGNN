@@ -1,0 +1,8 @@
+name: Yelp
+multilabel: True
+eval_metric: 'micro-f1'
+dataset_path: 'datasets/dgl-datasets/datasets'
+part_path: 'datasets/dgl-datasets/partitions'
+shuffle_data: true
+num_parts: 4
+partition_method: 'random'
